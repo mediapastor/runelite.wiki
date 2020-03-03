@@ -1,0 +1,1 @@
+https://github.com/open-osrs/runelite/wiki/Building-with-IntelliJ-IDEA#building-the-project
